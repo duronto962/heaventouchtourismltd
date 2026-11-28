@@ -4841,6 +4841,12 @@ button:focus-visible {
     color: #168653;
 }
 
+.contact-info-panel .contact-icon img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
 .contact-info-panel a {
     color: #092b45;
     text-decoration: none;
